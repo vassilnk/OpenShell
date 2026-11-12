@@ -50,6 +50,10 @@ pub mod extension {
     pub use openshell_driver_sdk::proto::extension::v1;
 }
 
+pub mod driver_contract {
+    pub use openshell_driver_sdk::proto::driver_contract::v1;
+}
+
 #[allow(
     clippy::all,
     clippy::pedantic,
